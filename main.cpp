@@ -72,8 +72,6 @@ int main() {
             score(snakeLength, highScore);
             Sleep(150);
             if(endGame) state = "GAMEOVER";
-            gotoxy(WIDTH + 20, HEIGHT / 2 + 5);
-            cout << snakeLength;
         }
 
         if(state == "PAUSE")
